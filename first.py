@@ -1,4 +1,4 @@
-def run_calculator():
+def run_calculators():
     print("Simple Calculator")
     print("Operations: +, -, *, /")
 
