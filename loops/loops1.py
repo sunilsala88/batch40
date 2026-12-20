@@ -40,3 +40,12 @@ print(list(stock_prices.items()))
 
 for k,v in stock_prices.items():
     print(k,v)
+
+
+fib = [0, 1]
+
+for i in range(8):
+    fib.append(fib[-1] + fib[-2])
+
+print(fib)
+
